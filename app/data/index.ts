@@ -47,7 +47,7 @@ export const stats = {
   leadershipRoles: "5+",
   technologies: "15+",
   studentsReached: "600+",
-  githubRepos: 10
+  githubRepos: 11
 };
 
 // ============================================================
@@ -297,23 +297,24 @@ export const projects = [
     ]
   },
   {
-    title: "mishti-website",
-    description: "A Python-based website project",
-    problem: "Building a modern web presence with Python-based backend.",
-    solution: "Developed a Python web application for web development practice.",
+    title: "Mishti & Mimi",
+    description: "Full-stack website for a dessert business with ordering and email notifications",
+    problem: "Mishti & Mimi needed an online presence that could present its desserts and capture customer order requests in one place.",
+    solution: "Built a full-stack ordering experience with a FastAPI backend, PostgreSQL storage, and a React + TypeScript frontend. New order requests are saved and can trigger an email notification.",
     metrics: [
-      "Python web development practice",
-      "Web application architecture",
-      "Learning project for web technologies"
+      "Order requests saved to PostgreSQL",
+      "Email notification support for new orders",
+      "Responsive React and TypeScript storefront"
     ],
-    technologies: ["Python"],
-    image: "https://image.thum.io/get/width/1200/crop/675/https://mishti-and-mimi-website.vercel.app",
+    technologies: ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Vite"],
+    image: "https://image.thum.io/get/width/1200/crop/675/https://sadia-f.github.io/mishti-website/",
     github: "https://github.com/Sadia-F/mishti-website",
-    liveDemo: "https://mishti-and-mimi-website.vercel.app",
-    date: "August 2026",
+    liveDemo: "https://sadia-f.github.io/mishti-website/",
+    date: "September 2026",
     highlights: [
-      "Python-based web development practice",
-      "Web application architecture learning"
+      "Built a FastAPI backend with asynchronous PostgreSQL access",
+      "Created a React 19 and TypeScript storefront with Vite",
+      "Designed order handling with optional email notifications"
     ]
   }
 ];
