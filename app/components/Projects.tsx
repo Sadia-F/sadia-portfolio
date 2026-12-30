@@ -1,13 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { projects } from "../data";
+import { featuredProjectTitle, projects } from "../data";
 import { motion, AnimatePresence } from "framer-motion";
 import ProjectImage from "./ProjectImage";
 import TiltCard from "./TiltCard";
 
 const categories = ["All", "Java", "Python", "React"];
-const featuredProjectTitle = "NYIT Badminton Team Manager";
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState("All");

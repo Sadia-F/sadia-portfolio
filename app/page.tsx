@@ -17,7 +17,7 @@ import Footer from "./components/Footer";
 import ScrollProgress from "./components/ScrollProgress";
 import BackToTop from "./components/BackToTop";
 import Timeline from "./components/Timeline";
-import FeaturedBadminton from "./components/FeaturedBadminton";
+import FeaturedProject from "./components/FeaturedProject";
 import Connect from "./components/Connect";
 import Testimonials from "./components/Testimonials";
 import CommandPalette from "./components/CommandPalette";
@@ -181,7 +181,7 @@ export default function Home() {
       <SectionDivider />
       <Experience />
       <SectionDivider />
-      <FeaturedBadminton />
+      <FeaturedProject />
       <SectionDivider />
       <Projects />
       <SectionDivider />

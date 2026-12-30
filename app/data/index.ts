@@ -169,6 +169,8 @@ export const experience = [
 // ============================================================
 // PROJECTS
 // ============================================================
+export const featuredProjectTitle = "2027 Personal Planner";
+
 export const projects = [
   {
     title: "2027 Personal Planner",
