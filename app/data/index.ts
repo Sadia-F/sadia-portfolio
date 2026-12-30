@@ -43,7 +43,7 @@ export const careerNarrative = {
 // VISUAL STATS
 // ============================================================
 export const stats = {
-  projects: 7,
+  projects: 8,
   leadershipRoles: "5+",
   technologies: "15+",
   studentsReached: "600+",
@@ -170,6 +170,28 @@ export const experience = [
 // PROJECTS
 // ============================================================
 export const projects = [
+  {
+    title: "2027 Personal Planner",
+    description: "Private full-stack productivity and lifestyle management application",
+    problem: "Managing tasks, wellness, faith routines, and personal goals across separate apps made daily planning difficult.",
+    solution: "Designed and built a responsive React dashboard connected to a Spring Boot REST API and MySQL. The locally hosted planner brings daily tracking, scheduling, and journaling into one private workspace.",
+    metrics: [
+      "Unified calendar, tasks, goals, and daily trackers",
+      "Recurring reminders and historical progress views",
+      "Owner authentication with session and CSRF protection"
+    ],
+    technologies: ["React", "JavaScript", "Java", "Spring Boot", "Spring Security", "JPA", "MySQL", "Docker", "Nginx"],
+    image: "",
+    github: "https://github.com/Sadia-F/2027-personal-planner",
+    privateRepository: true,
+    liveDemo: null,
+    date: "",
+    highlights: [
+      "Designed customizable themes, quick-add forms, and editable history views",
+      "Integrated browser-based food suggestions and USDA nutrition data",
+      "Containerized services with Docker Compose and configured Nginx API routing"
+    ]
+  },
   {
     title: "forDalia",
     description: "Brand website for a New York event styling, gifting, and gathering studio",
